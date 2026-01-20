@@ -1,0 +1,13 @@
+/* Basic styling to match the image table */
+body{font-family: Georgia, serif; padding:20px; background:#fff}
+.wrap{max-width:820px;margin:0 auto}
+.schedule{width:100%;border-collapse:collapse;table-layout:fixed;border:3px solid #666}
+.schedule th{border:2px solid #666;padding:10px;text-align:center;vertical-align:middle;background-color:#f0f0f0;font-weight:bold;font-size:0.9em}
+.schedule td{border:2px solid #666;padding:10px;text-align:center;vertical-align:middle}
+.schedule .day{width:15%;font-weight:bold}
+.schedule .seminar{font-size:1em;font-weight:bold}
+.schedule .schedule{font-weight:bold}
+.schedule .topic{font-weight:bold}
+.schedule .dayname{font-weight:normal;text-align:center}
+.topiccell{text-align:left;padding:10px;border:2px solid #666}
+.time{font-size:0.85em}
